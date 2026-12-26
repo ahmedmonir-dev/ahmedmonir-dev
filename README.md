@@ -6,8 +6,8 @@ Data Science Student @ The American University in Cairo · Exchange @ University
 
 ## About Me
 
-* 🎓 Data Science student at **The American University in Cairo**
-* 📊 Interested in **Data Analytics, Machine Learning, Deep Learning, and Business Intelligence**
+* 🎓 Data Science senior at **The American University in Cairo**
+* 📊 Interested in **Data Analytics, Machine Learning, Deep Learning, AI Engineering and Business Intelligence**
 * 🪞 Working on my graduation project, **[MRAIA](https://github.com/ahmedmonir-dev/MRAIA)**, a real-time virtual try-on smart mirror
 * 🤖 Building projects in **NLP, Deep Learning, Computer Vision, RAG, and AI-powered applications**
 * 🥽 Also interested in **AR/VR development**
