@@ -7,25 +7,33 @@ Data Science Student @ The American University in Cairo · Exchange @ University
 ## About Me
 
 * 🎓 Data Science senior at **The American University in Cairo**
-* 📊 Interested in **Data Analytics, Machine Learning, Deep Learning, AI Engineering and Business Intelligence**
+* 📊 Interested in **Data Analytics, Machine Learning, Deep Learning, AI Engineering, and Business Intelligence**
 * 🪞 Working on my graduation project, **[MRAIA](https://github.com/ahmedmonir-dev/MRAIA)**, a real-time virtual try-on smart mirror
-* 🤖 Building projects in **NLP, Deep Learning, Computer Vision, RAG, and AI-powered applications**
-* 🥽 Also interested in **AR/VR development**
-* 🚀 Always learning and building practical data-driven projects
+* 🤖 Building **LLM agents, RAG systems, NLP classifiers, and computer vision pipelines**, from data preparation to APIs and web apps
+* ⚡ Co-built **[Venture Builder](https://github.com/Beshoy-Maher/MADS_Hackathon)**, an open-source team of AI agents that tests business ideas, in a 36-hour hackathon
+* 🧪 Focused on **honest evaluation**: held-out tests, confidence intervals, and false positive rates
+* 📈 Experienced in **statistical modeling** with Python and R: regression, classification, clustering, and exploratory analysis
+* 🥽 Also interested in **AR/VR development** with Unity and HoloLens 2, and C++ apps and games with Qt
 
 ---
 
 ## Tech Stack
 
-**Languages:** Python · R · SQL · C++ · C# 
+**Languages:** Python · R · SQL · C++ · C# · JavaScript
 
-**Data Science & ML:** Pandas · NumPy · Scikit-learn · PyTorch · Jupyter Notebook
+**Data Science & ML:** Pandas · NumPy · SciPy · Scikit-learn · Statsmodels · PyTorch · Hugging Face Transformers · ONNX Runtime · caret · Jupyter Notebook
 
-**Visualization & BI:** Matplotlib · Seaborn · Power BI · Tableau · Excel
+**LLMs & Agents:** RAG · Tool calling · Multi-agent systems · Model Context Protocol (MCP) · Ollama · LangChain · ChromaDB · Sentence Transformers
 
-**AI / CV / NLP:** RAG · NLP · Computer Vision · OpenCV · TF-IDF · Linear SVM
+**NLP & Computer Vision:** TF-IDF · Linear SVM · DistilRoBERTa fine-tuning · OpenCV · DensePose · Virtual try-on
 
-**Tools:** Git · GitHub · Flask · CI/CD · Unity · Microsoft Hololens 2
+**Visualization & BI:** Matplotlib · Seaborn · ggplot2 · Power BI · Tableau · Excel
+
+**Backend & Databases:** FastAPI · Flask · Streamlit · DuckDB · Cloudflare Workers & D1
+
+**Tools & Testing:** Git · GitHub Actions (CI/CD) · Docker · pytest
+
+**AR/VR & Desktop:** Unity · Microsoft HoloLens 2 · Vuforia · Qt
 
 ---
 
